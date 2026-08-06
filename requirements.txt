@@ -3,6 +3,10 @@ uvicorn
 python-multipart
 pillow
 torch
+torchvision
 transformers
 qwen-vl-utils
 accelerate
+packaging
+numpy
+requests

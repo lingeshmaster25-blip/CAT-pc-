@@ -46,6 +46,7 @@ RUN_FLAG = "--run-server"
 #
 # ---------------------------------------------------------------------
 import torch
+import torchvision
 import transformers
 from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
 import qwen_vl_utils
@@ -54,6 +55,9 @@ import uvicorn
 import PIL
 import multipart  # python-multipart — needed internally by FastAPI's UploadFile
 import accelerate  # needed by transformers' device_map="auto"
+import packaging
+import numpy
+import requests
 
 
 def resource_path(filename):
