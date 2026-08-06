@@ -45,6 +45,15 @@ RUN_FLAG = "--run-server"
 #   import tensorflow
 #
 # ---------------------------------------------------------------------
+import torch
+import transformers
+from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
+import qwen_vl_utils
+import fastapi
+import uvicorn
+import PIL
+import multipart  # python-multipart — needed internally by FastAPI's UploadFile
+import accelerate  # needed by transformers' device_map="auto"
 
 
 def resource_path(filename):
